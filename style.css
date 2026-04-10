@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+.fitts-nav {
+    background-color: #333;
+    /* Placing it at the very top (Edge of screen) makes it an "Infinite Target" */
+}
+
+.fitts-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.nav-item {
+    color: white;
+    /* Fitts' Law: Large padding = Large target area */
+    padding: 25px 40px; 
+    cursor: pointer;
+    transition: background 0.3s;
+    font-weight: bold;
+}
+
+.nav-item:hover {
+    background-color: #555;
+}
+
+.content {
+    padding: 50px;
+    text-align: center;
+}
+
+#nav-feedback {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    color: #007bff;
+}

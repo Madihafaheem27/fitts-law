@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fitts' Law Navbar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="fitts-nav">
+        <ul>
+            <li class="nav-item" onclick="showFeedback('Home')">Home</li>
+            <li class="nav-item" onclick="showFeedback('Products')">Products</li>
+            <li class="nav-item" onclick="showFeedback('Services')">Services</li>
+            <li class="nav-item" onclick="showFeedback('Contact')">Contact</li>
+        </ul>
+    </nav>
+
+    <div class="content">
+        <h1>Fitts' Law Navigation Example</h1>
+        <p>Notice how the entire area around the text is clickable, not just the text itself.</p>
+        <div id="nav-feedback">Click a menu item!</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
